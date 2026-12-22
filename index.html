@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https:; frame-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; require-trusted-types-for 'script'; trusted-types agentify-website">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kiriyama Town 霧山町 · Moving here (fictional demo town)</title>
+  <meta name="description" content="Kiriyama Town is a fictional mountain town in Japan, made for the Engawa demo. See its empty houses, run its relocation support rules for your household, and talk to its desk.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="js/app.js"></script>
+  <script type="module" src="site.js"></script>
+</head>
+<body class="town">
+  <a class="skip" href="#houses">Skip to the houses</a>
+  <header class="topbar">
+    <div class="wrap topbar-row">
+      <a class="brand" href="#top" aria-label="Kiriyama Town, top of the page">
+        <img src="favicon.svg" alt="" width="34" height="34">
+        <span class="brand-name">Kiriyama Town</span>
+        <span class="brand-ja" lang="ja">霧山町</span>
+      </a>
+      <span class="badge">Fictional demo town</span>
+      <nav class="topnav" aria-label="On this page">
+        <a href="#houses">Houses</a>
+        <a href="#support">Support</a>
+        <a href="#estimate">Estimate</a>
+        <a href="#life">Life</a>
+        <a href="#desk">Desk</a>
+        <a href="#assistant" class="topnav-ask">Ask</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="top" aria-labelledby="town-title">
+    <div class="hero-sky">
+      <div class="wrap hero-row">
+      <div class="hero-copy">
+        <p class="eyebrow">Mountain town · 3,900 people · 2 h 40 min from Tokyo</p>
+        <h1 id="town-title">Kiriyama Town <span lang="ja">霧山町</span></h1>
+        <p class="tagline">Tea terraces, cedar hills, and a school your children can walk to.</p>
+        <div class="hero-actions">
+          <a class="button" href="#houses">See the houses</a>
+          <a class="button ghost" href="#estimate">Work out my support</a>
+        </div>
+      </div>
+      <aside class="glance" aria-label="At a glance">
+        <p class="eyebrow">At a glance</p>
+        <dl>
+          <div><dt>5 houses for sale</dt><dd class="num">from ¥1.8M</dd></div>
+          <div><dt>Relocation grant</dt><dd class="num">¥1M + ¥1M a child</dd></div>
+          <div><dt>Remote-work newcomer grant</dt><dd class="num">¥300k a household</dd></div>
+          <div><dt>Akiya repair aid</dt><dd class="num">half, up to ¥600k</dd></div>
+          <div><dt>The desk replies in</dt><dd class="num">3 working days</dd></div>
+        </dl>
+      </aside>
+      </div>
+    </div>
+    <div class="hero-land">
+      <img src="img/hero.svg" alt="Tea terraces and cedar hills with a few houses, under a pale sky" width="1600" height="360">
+    </div>
+    <div class="deck" aria-hidden="true"></div>
+  </section>
+
+  <nav class="wrap steps" aria-label="How moving here works">
+    <ol>
+      <li><a href="#houses"><span class="step-num">1</span><span><strong>Look at houses</strong><small>5 for sale now</small></span></a></li>
+      <li><a href="#estimate"><span class="step-num">2</span><span><strong>Check your support</strong><small>Our rules, run in your browser</small></span></a></li>
+      <li><a href="#desk"><span class="step-num">3</span><span><strong>Talk to the desk</strong><small>Reply within 3 working days</small></span></a></li>
+      <li><a href="#life"><span class="step-num">4</span><span><strong>Come and stay</strong><small>Try a week before you decide</small></span></a></li>
+    </ol>
+  </nav>
+
+  <main>
+    <section class="section wrap" id="houses" aria-labelledby="houses-title">
+      <div class="section-head">
+        <p class="eyebrow">Akiya bank <span lang="ja">空き家バンク</span></p>
+        <h2 id="houses-title">Empty houses for sale</h2>
+        <p class="lead">Asking prices from the owners. Repair costs are the town's estimate after an inspection. You can ask about any house without registering.</p>
+      </div>
+      <div class="house-grid">
+        <article class="house-card" id="house-KR-07">
+          <div class="house-picture">
+            <img src="img/house-KR-07.svg" alt="Two-storey family house near the school" width="448" height="292" loading="lazy">
+            <span class="house-id">KR-07</span>
+            <span class="house-status available">For sale</span>
+          </div>
+          <div class="house-body">
+            <h3>Two-storey family house near the school</h3>
+            <p class="house-meta">Built 1978 · 5DK · 118 m² house · 410 m² land</p>
+            <dl class="house-money">
+              <div><dt>Price</dt><dd class="num">¥2,800,000</dd></div>
+              <div><dt>Repairs</dt><dd class="num">¥3,200,000</dd></div>
+              <div class="total"><dt>Total</dt><dd class="num">¥6,000,000</dd></div>
+            </dl>
+            <p class="house-repairs">New bath and kitchen, wall insulation, roof check.</p>
+            <dl class="house-distances">
+              <div><dt>School</dt><dd>1.2 km</dd></div>
+              <div><dt>Station</dt><dd>2.5 km</dd></div>
+              <div><dt>Clinic</dt><dd>0.8 km</dd></div>
+            </dl>
+            <ul class="house-features"><li class="chip">Garden</li><li class="chip">Parking</li></ul>
+            <div class="house-actions">
+              <button type="button" class="primary small" data-estimate-house="KR-07">My support for this house</button>
+              <button type="button" class="secondary small" data-ask-house="KR-07">Ask the desk</button>
+            </div>
+          </div>
+        </article>
+        <article class="house-card" id="house-KR-03">
+          <div class="house-picture">
+            <img src="img/house-KR-03.svg" alt="Farmhouse with a storehouse and tea field" width="448" height="292" loading="lazy">
+            <span class="house-id">KR-03</span>
+            <span class="house-status available">For sale</span>
+          </div>
+          <div class="house-body">
+            <h3>Farmhouse with a storehouse and tea field</h3>
+            <p class="house-meta">Built 1965 · 7DK · 182 m² house · 1240 m² land</p>
+            <dl class="house-money">
+              <div><dt>Price</dt><dd class="num">¥1,800,000</dd></div>
+              <div><dt>Repairs</dt><dd class="num">¥4,800,000</dd></div>
+              <div class="total"><dt>Total</dt><dd class="num">¥6,600,000</dd></div>
+            </dl>
+            <p class="house-repairs">Roof under the metal sheeting, water pipes, kitchen.</p>
+            <dl class="house-distances">
+              <div><dt>School</dt><dd>4.6 km<small>Town bus to school, stop 300 m away.</small></dd></div>
+              <div><dt>Station</dt><dd>6.0 km</dd></div>
+              <div><dt>Clinic</dt><dd>3.0 km</dd></div>
+            </dl>
+            <ul class="house-features"><li class="chip">Vegetable field</li><li class="chip">Veranda (engawa)</li><li class="chip">Storehouse</li><li class="chip">Parking</li><li class="chip">Garden</li></ul>
+            <div class="house-actions">
+              <button type="button" class="primary small" data-estimate-house="KR-03">My support for this house</button>
+              <button type="button" class="secondary small" data-ask-house="KR-03">Ask the desk</button>
+            </div>
+          </div>
+        </article>
+        <article class="house-card" id="house-KR-11">
+          <div class="house-picture">
+            <img src="img/house-KR-11.svg" alt="Easy-care house by the station" width="448" height="292" loading="lazy">
+            <span class="house-id">KR-11</span>
+            <span class="house-status available">For sale</span>
+          </div>
+          <div class="house-body">
+            <h3>Easy-care house by the station</h3>
+            <p class="house-meta">Built 1992 · 4LDK · 104 m² house · 330 m² land</p>
+            <dl class="house-money">
+              <div><dt>Price</dt><dd class="num">¥4,900,000</dd></div>
+              <div><dt>Repairs</dt><dd class="num">¥900,000</dd></div>
+              <div class="total"><dt>Total</dt><dd class="num">¥5,800,000</dd></div>
+            </dl>
+            <p class="house-repairs">Wallpaper and a new water heater.</p>
+            <dl class="house-distances">
+              <div><dt>School</dt><dd>1.8 km</dd></div>
+              <div><dt>Station</dt><dd>1.1 km</dd></div>
+              <div><dt>Clinic</dt><dd>1.0 km</dd></div>
+            </dl>
+            <ul class="house-features"><li class="chip">Parking</li><li class="chip">Garden</li></ul>
+            <div class="house-actions">
+              <button type="button" class="primary small" data-estimate-house="KR-11">My support for this house</button>
+              <button type="button" class="secondary small" data-ask-house="KR-11">Ask the desk</button>
+            </div>
+          </div>
+        </article>
+        <article class="house-card is-negotiating" id="house-KR-14">
+          <div class="house-picture">
+            <img src="img/house-KR-14.svg" alt="One-storey house with a vegetable field" width="448" height="292" loading="lazy">
+            <span class="house-id">KR-14</span>
+            <span class="house-status negotiating">Under negotiation</span>
+          </div>
+          <div class="house-body">
+            <h3>One-storey house with a vegetable field</h3>
+            <p class="house-meta">Built 1971 · 4K · 79 m² house · 720 m² land</p>
+            <dl class="house-money">
+              <div><dt>Price</dt><dd class="num">¥600,000</dd></div>
+              <div><dt>Repairs</dt><dd class="num">¥3,900,000</dd></div>
+              <div class="total"><dt>Total</dt><dd class="num">¥4,500,000</dd></div>
+            </dl>
+            <p class="house-repairs">Floors, toilet, roof tiles on the north side.</p>
+            <dl class="house-distances">
+              <div><dt>School</dt><dd>3.4 km<small>Town bus to school, stop 500 m away.</small></dd></div>
+              <div><dt>Station</dt><dd>4.2 km</dd></div>
+              <div><dt>Clinic</dt><dd>2.6 km</dd></div>
+            </dl>
+            <ul class="house-features"><li class="chip">Vegetable field</li><li class="chip">Garden</li><li class="chip">Veranda (engawa)</li><li class="chip">Parking</li></ul>
+          <p class="hazard"><strong>Hazard map:</strong> The slope behind the house is in a landslide warning zone.</p>
+            <div class="house-actions">
+              <button type="button" class="primary small" data-estimate-house="KR-14">My support for this house</button>
+              <button type="button" class="secondary small" data-ask-house="KR-14">Ask the desk</button>
+            </div>
+          </div>
+        </article>
+        <article class="house-card" id="house-KR-18">
+          <div class="house-picture">
+            <img src="img/house-KR-18.svg" alt="Bright house with a mountain view" width="448" height="292" loading="lazy">
+            <span class="house-id">KR-18</span>
+            <span class="house-status available">For sale</span>
+          </div>
+          <div class="house-body">
+            <h3>Bright house with a mountain view</h3>
+            <p class="house-meta">Built 1985 · 5LDK · 132 m² house · 460 m² land</p>
+            <dl class="house-money">
+              <div><dt>Price</dt><dd class="num">¥3,500,000</dd></div>
+              <div><dt>Repairs</dt><dd class="num">¥2,100,000</dd></div>
+              <div class="total"><dt>Total</dt><dd class="num">¥5,600,000</dd></div>
+            </dl>
+            <p class="house-repairs">Bathroom, a new roof coating, garden fence.</p>
+            <dl class="house-distances">
+              <div><dt>School</dt><dd>0.6 km</dd></div>
+              <div><dt>Station</dt><dd>2.0 km</dd></div>
+              <div><dt>Clinic</dt><dd>0.5 km</dd></div>
+            </dl>
+            <ul class="house-features"><li class="chip">Garden</li><li class="chip">Parking</li></ul>
+            <div class="house-actions">
+              <button type="button" class="primary small" data-estimate-house="KR-18">My support for this house</button>
+              <button type="button" class="secondary small" data-ask-house="KR-18">Ask the desk</button>
+            </div>
+          </div>
+        </article>
+        <article class="house-card" id="house-KR-21">
+          <div class="house-picture">
+            <img src="img/house-KR-21.svg" alt="Newer house ready to move into" width="448" height="292" loading="lazy">
+            <span class="house-id">KR-21</span>
+            <span class="house-status available">For sale</span>
+          </div>
+          <div class="house-body">
+            <h3>Newer house ready to move into</h3>
+            <p class="house-meta">Built 2003 · 3LDK · 92 m² house · 250 m² land</p>
+            <dl class="house-money">
+              <div><dt>Price</dt><dd class="num">¥6,800,000</dd></div>
+              <div><dt>Repairs</dt><dd class="num">¥300,000</dd></div>
+              <div class="total"><dt>Total</dt><dd class="num">¥7,100,000</dd></div>
+            </dl>
+            <p class="house-repairs">Cleaning and small fixes only.</p>
+            <dl class="house-distances">
+              <div><dt>School</dt><dd>1.4 km</dd></div>
+              <div><dt>Station</dt><dd>1.6 km</dd></div>
+              <div><dt>Clinic</dt><dd>1.2 km</dd></div>
+            </dl>
+            <ul class="house-features"><li class="chip">Parking</li></ul>
+            <div class="house-actions">
+              <button type="button" class="primary small" data-estimate-house="KR-21">My support for this house</button>
+              <button type="button" class="secondary small" data-ask-house="KR-21">Ask the desk</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section wrap" id="support" aria-labelledby="support-title">
+      <div class="section-head">
+        <p class="eyebrow">Relocation support <span lang="ja">移住支援</span></p>
+        <h2 id="support-title">What the town gives people who move here</h2>
+        <p class="lead">These are the town's rules as published. The same rules are in <a href="js/town-data.js">js/town-data.js</a>, so this page, our assistant and any site you trust can run them for you.</p>
+      </div>
+      <div class="card table-wrap rules-card">
+        <table class="rules">
+          <thead>
+            <tr><th scope="col">Programme</th><th scope="col">How much</th><th scope="col">Who can get it</th><th scope="col">What you agree to</th></tr>
+          </thead>
+          <tbody>
+            <tr id="program-relocation_grant">
+              <th scope="row"><span class="program-name">Relocation grant</span><span class="program-ja" lang="ja">移住支援金</span><small>For households moving from Tokyo&#39;s 23 wards who take a local job or start a business here.</small></th>
+              <td class="program-amount"><strong class="num">¥1,000,000</strong><small>per household (¥600,000 if you move alone)</small><small>plus ¥1,000,000 for each child under 18</small></td>
+              <td><ul><li>Lived in, or commuted to, Tokyo&#39;s 23 wards for at least 5 of the last 10 years</li><li>Including the whole year just before the move</li><li>Someone in the household takes a job listed on the prefecture&#39;s job site, or starts a business with the prefecture&#39;s startup grant</li></ul></td>
+              <td><p>Live here for 5 years. Leave within 3 years and you repay all of it; within 5 years, half.</p><small>Apply between 3 months and 1 year after moving in.</small></td>
+            </tr>
+            <tr id="program-remote_newcomer">
+              <th scope="row"><span class="program-name">Remote-work newcomer grant</span><span class="program-ja" lang="ja">テレワーク移住応援金</span><small>The town&#39;s own grant for households who keep working remotely for an employer outside the town.</small></th>
+              <td class="program-amount"><strong class="num">¥300,000</strong><small>per household (¥200,000 if you move alone)</small></td>
+              <td><ul><li>The household keeps its current jobs and works remotely from Kiriyama</li></ul></td>
+              <td><p>Live here for 3 years, or repay it.</p><small>Apply within 6 months of moving in.</small></td>
+            </tr>
+            <tr id="program-akiya_repair">
+              <th scope="row"><span class="program-name">Akiya repair aid</span><span class="program-ja" lang="ja">空き家改修補助</span><small>Half of the repair cost of a house from this akiya bank, up to 600,000 yen.</small></th>
+              <td class="program-amount"><strong class="num">Half</strong><small>of the repair cost, up to ¥600,000</small></td>
+              <td><p>Anyone who buys a house from this akiya bank</p></td>
+              <td><p>Use a builder based in Kiriyama, and live in the house for 5 years.</p><small>Apply before the repair work starts.</small></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="benefits">
+        <h3>Also for every family</h3>
+        <ul>
+          <li>Children&#39;s medical costs are free up to age 18.</li>
+          <li>Nursery is free from the second child.</li>
+          <li>The town lends a furnished trial room in the centre for up to 7 nights, 2,000 yen a night.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section wrap" id="estimate" aria-labelledby="estimate-title">
+      <div class="section-head">
+        <p class="eyebrow">Your estimate</p>
+        <h2 id="estimate-title">Work out your support</h2>
+        <p class="lead">Answer five questions. The town's rules run here, in your browser. Nothing you type leaves this page.</p>
+      </div>
+      <div class="estimate-layout">
+        <form id="estimate-form" class="card estimate-form" novalidate>
+          <div class="field-pair">
+            <div class="field">
+              <label for="est-adults">Adults moving</label>
+              <select id="est-adults" name="adults">
+                <option value="1">1</option>
+                <option value="2" selected>2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="est-children">Children's ages</label>
+              <input id="est-children" name="children" inputmode="numeric" autocomplete="off" placeholder="such as 3, 7" value="3, 7">
+            </div>
+          </div>
+          <div class="field">
+            <label for="est-years">Years lived in, or commuting to, Tokyo's 23 wards (of the last 10)</label>
+            <input id="est-years" name="years" type="number" min="0" max="10" value="6">
+          </div>
+          <label class="check"><input type="checkbox" name="lastYear" checked> <span>Including the whole year just before the move</span></label>
+          <fieldset class="field">
+            <legend>Work after the move</legend>
+            <div class="choice-row">
+              <label><input type="radio" name="work" value="local_job" checked> Take a local job</label>
+              <label><input type="radio" name="work" value="remote_only"> Keep my job, work remotely</label>
+              <label><input type="radio" name="work" value="startup"> Start a business here</label>
+              <label><input type="radio" name="work" value="undecided"> Not decided</label>
+            </div>
+          </fieldset>
+          <div class="field">
+            <label for="est-house">House</label>
+            <select id="est-house" name="house">
+              <option value="">No house yet, household support only</option>
+              <option value="KR-07">KR-07 · Two-storey family house near the school</option>
+              <option value="KR-03">KR-03 · Farmhouse with a storehouse and tea field</option>
+              <option value="KR-11">KR-11 · Easy-care house by the station</option>
+              <option value="KR-14">KR-14 · One-storey house with a vegetable field</option>
+              <option value="KR-18">KR-18 · Bright house with a mountain view</option>
+              <option value="KR-21">KR-21 · Newer house ready to move into</option>
+            </select>
+          </div>
+          <button class="primary" type="submit">Work it out</button>
+        </form>
+        <div class="card estimate-result" id="estimate-result" aria-live="polite">
+          <p class="placeholder">Your estimate shows here: each programme, whether you qualify, and what a house would cost you after support.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="life" aria-labelledby="life-title">
+      <div class="section-head">
+        <p class="eyebrow">Life here <span lang="ja">山の町のくらし</span></p>
+        <h2 id="life-title">What daily life is like</h2>
+      </div>
+      <div class="life-grid">
+        <article class="life-card"><h3>Schools</h3><p>Kiriyama Elementary (about 180 pupils) and Kiriyama Junior High stand side by side in the town centre. The nearest high school is 35 minutes away by bus or train.</p></article>
+        <article class="life-card"><h3>Doctors</h3><p>Kiriyama Clinic in the centre sees adults every weekday and children on Tuesdays and Fridays. The nearest hospital with an emergency room is 25 km away.</p></article>
+        <article class="life-card"><h3>Getting around</h3><p>Most families use a car. The bus to Kiriyama Station runs 9 times a day, and the local train reaches the Shinkansen in 40 minutes.</p></article>
+        <article class="life-card"><h3>Seasons</h3><p>Mist on summer mornings, a few snowy days each winter. Winter tyres are recommended from December to March.</p></article>
+        <article class="life-card"><h3>Work</h3><p>Tea farms and the timber cooperative hire all year, and their jobs are listed on the prefecture&#39;s job site. The co-working room in the old post office has fibre internet.</p></article>
+        <article class="life-card"><h3>Neighbours</h3><p>Neighbourhood association dues are 6,000 yen a year, with two clean-up days in spring and autumn.</p></article>
+      </div>
+    </section>
+
+    <section class="section wrap" id="desk" aria-labelledby="desk-title">
+      <div class="section-head">
+        <p class="eyebrow">Kiriyama Relocation Desk <span lang="ja">霧山町 移住相談窓口</span></p>
+        <h2 id="desk-title">Talk to the desk</h2>
+        <p class="lead">Town Hall, 2nd floor. Weekdays 9:00-17:00 (Japan time). Japanese. English for online consultations, by appointment. We reply within 3 working days.</p>
+      </div>
+      <div class="desk-layout">
+        <form id="desk-form" class="card desk-form" novalidate>
+          <p id="desk-from" class="from-note" hidden>Engawa opened this form for you with the topic and the house filled in. It sent nothing about you: type your details below only if you want to.</p>
+          <div class="field-pair">
+            <div class="field">
+              <label for="desk-topic">About</label>
+              <select id="desk-topic" name="topic">
+                <option value="house_viewing">Viewing a house</option>
+                <option value="support">Support and grants</option>
+                <option value="trial_stay">A trial stay</option>
+                <option value="schools_and_childcare">Schools and childcare</option>
+                <option value="other">Something else</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="desk-house">House</label>
+              <select id="desk-house" name="houseId">
+                <option value="">None</option>
+                <option value="KR-07">KR-07</option>
+                <option value="KR-03">KR-03</option>
+                <option value="KR-11">KR-11</option>
+                <option value="KR-14">KR-14</option>
+                <option value="KR-18">KR-18</option>
+                <option value="KR-21">KR-21</option>
+              </select>
+            </div>
+          </div>
+          <fieldset class="field">
+            <legend>How to talk</legend>
+            <div class="choice-row">
+              <label><input type="radio" name="format" value="online" checked> Online call</label>
+              <label><input type="radio" name="format" value="phone"> Phone call</label>
+              <label><input type="radio" name="format" value="visit"> Visit the desk</label>
+            </div>
+          </fieldset>
+          <div class="field">
+            <label for="desk-situation">Your situation <small>(optional)</small></label>
+            <textarea id="desk-situation" name="situation" maxlength="200" placeholder="such as: Two adults and two children, moving from Tokyo next spring"></textarea>
+          </div>
+          <div class="field">
+            <label for="desk-question">Your question <small>(optional)</small></label>
+            <textarea id="desk-question" name="question" maxlength="300"></textarea>
+          </div>
+          <fieldset class="details">
+            <legend>Your details, for the desk only</legend>
+            <div class="field-pair">
+              <div class="field">
+                <label for="desk-name">Name</label>
+                <input id="desk-name" name="name" autocomplete="name" maxlength="80">
+              </div>
+              <div class="field">
+                <label for="desk-email">Email</label>
+                <input id="desk-email" name="email" type="email" autocomplete="email" maxlength="120">
+              </div>
+            </div>
+            <div class="field">
+              <label for="desk-phone">Phone <small>(optional)</small></label>
+              <input id="desk-phone" name="phone" type="tel" autocomplete="tel" maxlength="30">
+            </div>
+          </fieldset>
+          <button class="primary" type="submit">Send to the desk</button>
+          <div id="desk-result" aria-live="polite"></div>
+        </form>
+        <aside class="card inbox" aria-labelledby="inbox-title">
+          <div class="inbox-head">
+            <h3 id="inbox-title">Desk inbox <span class="chip plain">demo</span></h3>
+            <span class="inbox-count" id="desk-inbox-count">0</span>
+          </div>
+          <p class="fineprint">This demo town has no server. What you send stays in this browser and shows here exactly as the desk would get it, wherever you sent it from.</p>
+          <ol class="inbox-list" id="desk-inbox-list"></ol>
+          <button type="button" class="secondary small" id="desk-inbox-clear">Clear the demo inbox</button>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section wrap" aria-labelledby="assistant-heading">
+      <div id="assistant" class="assistant card assistant-card">
+        <p class="eyebrow">Assistant</p>
+        <h2 id="assistant-heading">Ask Kiriyama Town</h2>
+        <p>Tell it about your household. It finds houses that fit, works out your support with the town's rules, and fills in the desk form for you. It never asks for your name.</p>
+        <p class="assistant-note">Your messages and this page's data go to the AI provider you choose in the settings below. You confirm anything that cannot be undone before it happens.</p>
+        <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.</p>
+        <div id="agent-app">
+          <div data-ns-slot="header"></div>
+          <div class="assistant-panels">
+            <div data-ns-slot="chat"></div>
+            <div data-ns-slot="agents"></div>
+          </div>
+          <div data-ns-slot="settings"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-row">
+      <div>
+        <p class="footer-name">Kiriyama Town <span lang="ja">霧山町</span></p>
+        <p class="fineprint">A fictional town, made to show how a real one could publish its akiya bank and its support rules as an agentic site. Its people, houses and prices are invented. Its rules are modelled on Japan's relocation support for 2026, which differs from town to town.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="https://hidetohiranuma.github.io/engawa/">Compare towns on Engawa</a></li>
+        <li><a href="js/town-data.js">This town's rules as code</a></li>
+        <li><a href="agent-manifest.json">Agent manifest</a></li>
+        <li><a href="https://github.com/HIDETOHIRANUMA/engawa">Publish your own town</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

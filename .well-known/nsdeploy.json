@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "kiriyama_akiya_desk",
+      "front_man": "kiriyama_desk",
+      "aliases": [
+        "kiriyama_akiya_desk",
+        "kiriyama_desk"
+      ],
+      "url": "kiriyama_akiya_desk"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}
